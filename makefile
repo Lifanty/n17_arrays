@@ -1,5 +1,5 @@
 all: main_program.o func_replace_min.o read_arr.o
-	gcc main_program.o func_replace_min.o read_arr.o && del *.o && ./a.out
+	gcc main_program.o func_replace_min.o read_arr.o && rm *.o && ./a.out
 
 main_program.o: main_program.c
 	gcc -c main_program.c
